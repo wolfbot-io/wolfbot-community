@@ -48,13 +48,20 @@
 
 ---
 
-## Latest Release — v0.1.0-beta.21
+## Latest Release — v0.1.0-beta.25
 
-WolfBot Community **v0.1.0-beta.21** is the latest public release of the free self-hosted trading platform. It adds the **AI Analyst** (a read-only review of your own trade history), makes the Linux installer download only the Live Translate images your machine can run, installs a safe bridge from containers to a local Ollama, fills missing daily ROI days, and fixes a Live Translate restart loop on machines without a GPU. The Windows installer is unchanged from v0.1.0-beta.20.
+WolfBot Community **v0.1.0-beta.25** is the latest public release of the free self-hosted trading platform. It records trades that close on the exchange itself, starts reliably after a reboot, makes MT5 setup dependable, explains why Strategy Builder bots did or did not enter, and fixes KuCoin and BingX account connection. The Windows installer is still v0.1.0-beta.20.
 
 Highlights:
 
-- **AI Analyst** — a read-only review of your own trade history: final result, win rate versus break-even, long/short mix, drawdown and a short AI commentary. Numbers are computed by code; it never places or changes an order. Runs on a local Ollama model or your own API key.
+- **Exchange-side closes recorded** — positions closed outside WolfBot now appear in your history, even with Trailing off (`WOLFBOT_EXTERNAL_CLOSE_SYNC=0` disables).
+- **Reliable start after a reboot** — only missing images are downloaded, with retries while the network comes up.
+- **Dependable MT5 setup** — release-matched terminal and bridge images, verified at install and fetched again on connect if missing.
+- **Strategy Builder transparency** — the latest check per symbol with rule values and the reason for entering or not.
+- **Account connection fixes** — KuCoin Classic/Unified detection, BingX permission checks, Bitget copy-trading lead accounts on Unified Account.
+- **Bybit API key alerts** — one clear Telegram message when a key expires, is blocked or lacks a permission.
+- **Known issue (Bybit)** — a position can lose its stop-loss if price touches take-profit and turns back; see the release notes.
+- **AI Analyst** (from v0.1.0-beta.21) — a read-only review of your own trade history: final result, win rate versus break-even, long/short mix, drawdown and a short AI commentary. Numbers are computed by code; it never places or changes an order. Runs on a local Ollama model or your own API key.
 - **Smarter Linux installer** — downloads only the Live Translate images your hardware can run, and installs a safe container-to-Ollama bridge (`WOLFBOT_ONECLICK_PULL_ALL_TIERS=1` / `WOLFBOT_OLLAMA_BRIDGE=0` restore the old behavior).
 - **Daily ROI gap fill** — days missed while the PC was off are recovered from the exchange (`WOLFBOT_ROI_GAP_FILL=0` disables).
 - **Live Translate** — no more restart loop on machines without an NVIDIA GPU.
@@ -72,13 +79,13 @@ Downloads:
 
 | Platform | File | Download | SHA256 |
 |---|---|---|---|
-| 🐧 Linux — Debian / Ubuntu | `WolfBot-Setup-linux-amd64.deb` | **[⬇️ Download .deb](https://github.com/wolfbot-io/wolfbot-community/releases/download/v0.1.0-beta.21/WolfBot-Setup-linux-amd64.deb)** | `f8767fcd6c88954090ea6bed902f51f66a55189d6500722d397e970412d5ea7e` |
-| 🐧 Linux — any distro | `WolfBot-Setup-0.1.0-beta.21-linux-amd64.run` | **[⬇️ Download .run](https://github.com/wolfbot-io/wolfbot-community/releases/download/v0.1.0-beta.21/WolfBot-Setup-0.1.0-beta.21-linux-amd64.run)** | `795748c328064f8b4669479b652d6ab020fa5c954c08d2cf04c97a4f32178124` |
+| 🐧 Linux — Debian / Ubuntu | `WolfBot-Setup-linux-amd64.deb` | **[⬇️ Download .deb](https://github.com/wolfbot-io/wolfbot-community/releases/download/v0.1.0-beta.25/WolfBot-Setup-linux-amd64.deb)** | `d026c4c1656d8b804d8ec4ffe2a0cd06f8391642df4cb088f2d81059eac5a300` |
+| 🐧 Linux — any distro | `WolfBot-Setup-0.1.0-beta.25-linux-amd64.run` | **[⬇️ Download .run](https://github.com/wolfbot-io/wolfbot-community/releases/download/v0.1.0-beta.25/WolfBot-Setup-0.1.0-beta.25-linux-amd64.run)** | `372366f9ec8511885799d2d2d6ccdfb4c40b3e37a98395c1adf5b7305fe4539f` |
 | 🪟 Windows 64-bit (Docker edition) | `WolfBot-Setup-0.1.0-beta.20-windows-amd64.exe` | **[⬇️ Download .exe](https://github.com/wolfbot-io/wolfbot-community/releases/download/v0.1.0-beta.20/WolfBot-Setup-0.1.0-beta.20-windows-amd64.exe)** | `dafe8822fb41fac4156b34dfde24f08709f7bb7145275e5243084201ee5ce092` |
 
 Windows: public beta, not code-signed yet (SmartScreen will warn — compare the SHA256, then *More info → Run anyway*). Uninstall the older Windows "Native" build first.
 
-Read the full release notes: **[v0.1.0-beta.21](https://community.wolfbot.io/releases/0.1.0-beta.21)**.
+Read the full release notes: **[v0.1.0-beta.25](https://community.wolfbot.io/releases/0.1.0-beta.25)**.
 
 Recommended first run: install the signed package, open the local setup wizard, start with Simulation or a broker demo account, then add live trade-only API keys when you are ready.
 
