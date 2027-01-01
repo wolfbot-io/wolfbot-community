@@ -68,7 +68,6 @@ sitemap_priority: 0.60
 
 | Issue | Status | Workaround |
 |---|---|---|
-| Bybit: a position can lose its stop-loss when the price touches the take-profit trigger and turns back before the limit order fills | 🔴 Open in v0.1.0-beta.25 and earlier | Check open Bybit positions whose price recently reached take-profit, and set a stop-loss on the exchange if it is missing |
 | Windows: market-data connections failing to reconnect (reported on v0.1.0-beta.10) | 🟡 Not yet re-verified on v0.1.0-beta.15 | Order placement, TP/SL and risk guards were not affected; report any repeated reconnect warnings in the logs via GitHub Issues |
 | No mobile app | ℹ️ Not planned | Use browser on mobile |
 

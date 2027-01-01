@@ -60,7 +60,6 @@ Highlights:
 - **Strategy Builder transparency** — the latest check per symbol with rule values and the reason for entering or not.
 - **Account connection fixes** — KuCoin Classic/Unified detection, BingX permission checks, Bitget copy-trading lead accounts on Unified Account.
 - **Bybit API key alerts** — one clear Telegram message when a key expires, is blocked or lacks a permission.
-- **Known issue (Bybit)** — a position can lose its stop-loss if price touches take-profit and turns back; see the release notes.
 - **AI Analyst** (from v0.1.0-beta.21) — a read-only review of your own trade history: final result, win rate versus break-even, long/short mix, drawdown and a short AI commentary. Numbers are computed by code; it never places or changes an order. Runs on a local Ollama model or your own API key.
 - **Smarter Linux installer** — downloads only the Live Translate images your hardware can run, and installs a safe container-to-Ollama bridge (`WOLFBOT_ONECLICK_PULL_ALL_TIERS=1` / `WOLFBOT_OLLAMA_BRIDGE=0` restore the old behavior).
 - **Daily ROI gap fill** — days missed while the PC was off are recovered from the exchange (`WOLFBOT_ROI_GAP_FILL=0` disables).

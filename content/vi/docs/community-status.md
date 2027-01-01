@@ -70,7 +70,6 @@ sitemap_priority: 0.60
 
 | Vấn đề | Trạng thái | Cách thay thế |
 |---|---|---|
-| Bybit: vị thế có thể mất lệnh cắt lỗ khi giá chạm mức kích hoạt chốt lời rồi quay đầu trước khi lệnh limit khớp | 🔴 Còn trong v0.1.0-beta.25 và các bản trước | Kiểm tra vị thế Bybit đang mở có giá vừa chạm mức chốt lời, tự đặt cắt lỗ trên sàn nếu bị thiếu |
 | Windows: kết nối dữ liệu thị trường không kết nối lại được (ghi nhận trên v0.1.0-beta.10) | 🟡 Chưa kiểm chứng lại trên v0.1.0-beta.15 | Đặt lệnh, TP/SL và risk guard không bị ảnh hưởng; nếu thấy cảnh báo kết nối lại lặp lại trong log, hãy báo qua GitHub Issues |
 | Chưa có ứng dụng di động | ℹ️ Không có kế hoạch | Dùng trình duyệt trên di động |
 

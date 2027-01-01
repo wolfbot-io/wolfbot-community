@@ -49,10 +49,6 @@ The installer now downloads the MT5 terminal and bridge that match the release a
 - **Bybit**: one clear message when an API key has expired, is invalid, is blocked by its IP allowlist or lacks a permission, at most once every six hours per account. It follows your dashboard language (English or Vietnamese). Disable with `WOLFBOT_CREDENTIAL_ALERT_ENABLED=0`.
 - Repeated "failed to close position" alerts are limited, and short-lived unknown states no longer trigger one.
 
-## Known issue: Bybit take-profit and stop-loss
-
-On Bybit, take-profit is placed as a limit order slightly beyond its trigger price. If the price touches the trigger and turns back before the limit order fills, Bybit cancels the paired stop-loss, and the position can stay open **without a stop-loss**. This also affects earlier releases and is not fixed in v0.1.0-beta.25. If you trade on Bybit, check open positions whose price has recently reached the take-profit level, and set a stop-loss on the exchange if it is missing.
-
 ## Highlights carried over from previous releases
 
 ### TradingView webhook automation
