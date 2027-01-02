@@ -2,7 +2,7 @@
 title: "Connect OKX to WolfBot Community — Step-by-Step"
 description: "Connect OKX to WolfBot Community: create a Read + Trade API key with a passphrase, keep Withdraw off, and verify the connection safely."
 tested_version: "0.1.0-beta.16"
-last_updated: "2026-11-01"
+last_updated: "2027-01-02"
 platforms: ["windows", "linux"]
 brokers: ["okx"]
 category: "broker-setup"
@@ -14,9 +14,9 @@ sitemap_priority: 0.80
 ---
 # Connect OKX to WolfBot Community
 
-**Tested with WolfBot Community v0.1.0-beta.16** · Last updated: 2026-11-01
+**Tested with WolfBot Community v0.1.0-beta.16** · Last updated: 2027-01-02
 
-**OKX support status:** Release-dependent. OKX was added to Account Connect in v0.1.0-beta.16. Check **Exchange Accounts → Add Account** in your installed version: if OKX is listed, you can follow this guide; if not, update WolfBot first.
+**OKX support status:** Supported (beta), USDT-margined futures. OKX was added to Account Connect in v0.1.0-beta.16; if it is not listed under **Exchange Accounts → Add Account**, update WolfBot first.
 
 > **New to OKX?** Start with the [OKX account-opening guide](/brokers/open-okx-account). It covers registration, identity verification and authenticator security.
 

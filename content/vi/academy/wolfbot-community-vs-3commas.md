@@ -94,6 +94,5 @@ Người đã xây workflow sâu quanh preset DCA/Grid/Signal của 3Commas có 
 
 - [3Commas supported exchanges/features](https://help.3commas.io/en/articles/3108964-available-exchanges-and-supported-features)
 - [3Commas subscription plans](https://help.3commas.io/en/articles/8420093-available-subscription-plans)
-- [3Commas bot documentation](https://help.3commas.io/en/collections/3181349-bots-signal-dca-grid)
 
 Rà soát ngày 2026-09-01. Tính năng thay đổi theo release, broker, khu vực và gói; hãy đối chiếu capability đang hiển thị trước khi triển khai.

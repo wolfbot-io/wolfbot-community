@@ -9,8 +9,8 @@ difficulty: "beginner"
 estimated_time: "6 minutes"
 lang: "vi"
 translation_of: "tools/live-translate"
-next_guide: "/vi/download"
-related_guides: ["/vi/tools/meeting-translator", "/vi/tools/livestream-translator", "/vi/download", "/vi/getting-started", "/vi/security", "/vi/docs/self-hosted-explained"]
+next_guide: "/download"
+related_guides: ["/vi/tools/meeting-translator", "/vi/tools/livestream-translator", "/download", "/vi/getting-started", "/security", "/vi/docs/self-hosted-explained"]
 keywords: [
   "live translate wolfbot",
   "dịch realtime",
@@ -189,4 +189,4 @@ Chưa, với dịch giọng nói thời gian thực — tính năng này hiện 
 
 ## Bước tiếp theo
 
-> **[Tải WolfBot Community →](/vi/download)** và mở Live Translate ngay trong thanh điều hướng dashboard — không cần cài riêng, không cần đăng ký.
+> **[Tải WolfBot Community →](/download)** và mở Live Translate ngay trong thanh điều hướng dashboard — không cần cài riêng, không cần đăng ký.

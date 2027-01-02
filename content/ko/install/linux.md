@@ -2,7 +2,7 @@
 title: "WolfBot Community 설치 (Linux)"
 description: "Linux에 WolfBot Community를 단계별로 설치하는 방법 — 시스템 요구사항, 설치 프로그램 및 Docker 옵션."
 tested_version: "0.1.0-beta.10"
-last_updated: "2026-08-15"
+last_updated: "2027-01-02"
 platforms: ["linux"]
 category: "install"
 difficulty: "beginner"
@@ -17,7 +17,7 @@ translation_of: "install/linux"
 
 # Linux에 WolfBot Community 설치
 
-**WolfBot Community v0.1.0-beta.10에서 테스트됨** · 마지막 업데이트: 2026-08-15
+**WolfBot Community v0.1.0-beta.10에서 테스트됨** · 마지막 업데이트: 2027-01-02
 
 ## 시스템 요구사항
 
@@ -25,7 +25,7 @@ translation_of: "install/linux"
 |---|---|---|
 | **운영체제** | Ubuntu 20.04+ | Ubuntu 22.04 LTS |
 | **RAM** | 2 GB | 4 GB |
-| **저장공간** | 1 GB 여유 | 5 GB 여유 |
+| **저장공간** | 50 GB 여유 | 50 GB 이상 여유 |
 | **Docker** (Docker 설치 시) | 20.10+ | 최신 안정 버전 |
 
 ---

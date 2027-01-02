@@ -2,7 +2,7 @@
 title: "Install WolfBot Community on Ubuntu/Linux — Step-by-Step"
 description: "How to install WolfBot Community on Ubuntu 22.04, Ubuntu 24.04, or Debian 12. Download the .deb package and start trading across crypto and MT5 markets — no command line required."
 tested_version: "0.1.0-beta.10"
-last_updated: "2026-08-12"
+last_updated: "2027-01-02"
 platforms: ["linux"]
 category: "install"
 difficulty: "beginner"
@@ -23,7 +23,7 @@ sitemap_priority: 0.9
 
 # Install WolfBot Community on Ubuntu/Linux
 
-**Tested with WolfBot Community v0.1.0-beta.10** · Last updated: 2026-08-12 · Ubuntu 24.04 / Ubuntu 22.04 / Debian 12
+**Tested with WolfBot Community v0.1.0-beta.10** · Last updated: 2027-01-02 · Ubuntu 24.04 / Ubuntu 22.04 / Debian 12
 
 ## Who this guide is for
 
@@ -35,7 +35,7 @@ alternative is included further down for anyone who prefers it.
 ## What you need
 
 - Ubuntu 22.04 LTS, Ubuntu 24.04 LTS, or Debian 12 (64-bit)
-- At least 4 GB RAM, 4 GB free disk space
+- At least 4 GB RAM, 50 GB free disk space
 - Internet connection
 - Your account password (you'll be asked for it once, to allow the install
   — this is completely normal, every app installer on Linux asks for this)
@@ -117,8 +117,8 @@ distributions beyond Ubuntu/Debian too:
 
 ```bash
 cd ~/Downloads
-chmod +x wolfbot-oneclick-*.run
-./wolfbot-oneclick-*.run
+chmod +x WolfBot-Setup-*-linux-amd64.run
+./WolfBot-Setup-*-linux-amd64.run
 ```
 
 Both installers set up the exact same WolfBot Community stack — pick

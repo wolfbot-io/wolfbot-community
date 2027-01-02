@@ -131,7 +131,7 @@ export function DownloadCenter() {
             <ul className="space-y-1 text-sm" style={{ color: '#94A3B8' }}>
               <li>• Ubuntu 22.04 LTS, Ubuntu 24.04 LTS or Debian 12</li>
               <li>• 64-bit (x86-64)</li>
-              <li>• At least 4 GB RAM and 4 GB free disk</li>
+              <li>• At least 4 GB RAM and 50 GB free disk</li>
               <li>• Docker is set up automatically by the installer</li>
             </ul>
           </div>

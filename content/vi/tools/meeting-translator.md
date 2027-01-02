@@ -9,8 +9,8 @@ difficulty: "beginner"
 estimated_time: "5 minutes"
 lang: "vi"
 translation_of: "tools/meeting-translator"
-next_guide: "/vi/download"
-related_guides: ["/vi/tools/live-translate", "/vi/tools/livestream-translator", "/vi/security", "/vi/docs/self-hosted-explained"]
+next_guide: "/download"
+related_guides: ["/vi/tools/live-translate", "/vi/tools/livestream-translator", "/security", "/vi/docs/self-hosted-explained"]
 keywords: [
   "dịch realtime cuộc họp teams",
   "dịch google meet trực tiếp miễn phí",
@@ -98,4 +98,4 @@ Không. Nhận diện giọng nói và dịch đều chạy cục bộ.
 
 ## Bước tiếp theo
 
-> **[Tải WolfBot Community →](/vi/download)** rồi mở Live Translate — không đăng ký, không plugin họp.
+> **[Tải WolfBot Community →](/download)** rồi mở Live Translate — không đăng ký, không plugin họp.

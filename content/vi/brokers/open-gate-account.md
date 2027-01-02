@@ -2,7 +2,7 @@
 title: "Cách mở tài khoản Gate qua WolfBot: hướng dẫn chi tiết và an toàn"
 description: "Đăng ký Gate bằng referral WolfBot, hoàn thành xác minh danh tính, bật 2FA và hiểu rõ trạng thái tích hợp Gate trong WolfBot Community."
 tested_version: "0.1.0-beta.10"
-last_updated: "2026-10-24"
+last_updated: "2027-01-02"
 platforms: ["windows", "linux"]
 brokers: ["gate"]
 category: "broker-account-opening"
@@ -17,7 +17,7 @@ sitemap_priority: 0.75
 
 # Cách mở tài khoản Gate qua WolfBot
 
-> **Trạng thái WolfBot:** kết nối trực tiếp Gate trong WolfBot Community hiện là **planned**. Hướng dẫn này giúp tạo/bảo vệ tài khoản; không ngụ ý bạn có thể kết nối Gate ngay ở release hiện tại.
+> **Trạng thái WolfBot:** kết nối Gate futures trong WolfBot Community đang ở mức **thử nghiệm**: chưa được kiểm thử trọn vẹn với key thật. Hướng dẫn này giúp tạo và bảo vệ tài khoản.
 
 **[Mở trang đăng ký Gate qua WolfBot →](https://www.gate.com/referral/earn-together/invite/VgBGUVBd?ref=VgBGUVBd&ref_type=103&utm_cmp=rXJBDjtJ&activity_id=1774966633270)**
 
@@ -56,7 +56,7 @@ sitemap_priority: 0.75
 
 ## Chưa tạo API cho WolfBot ở thời điểm này
 
-Vì tích hợp Gate đang **planned**, một API key tạo sớm chỉ tăng bề mặt rủi ro. Hãy chờ khi trang `/brokers/gate` và capability của release công bố hỗ trợ. Khi đó tạo key mới, riêng cho WolfBot, chỉ Read/Trade và giữ **Withdrawal/Transfer tắt**.
+Vì kết nối Gate đang **thử nghiệm**, chỉ tạo API key khi bạn thật sự định dùng. Tạo key mới riêng cho WolfBot, quyền Perpetual Futures Read/Trade, **tắt Withdrawal/Transfer**, bắt đầu với khối lượng rất nhỏ và tự kiểm tra từng lệnh, TP/SL trên Gate.
 
 Trong lúc chờ, dùng broker đã có hướng dẫn Community như [Binance](/vi/brokers/binance), [Bybit](/vi/brokers/bybit) hoặc [Bitget](/vi/brokers/bitget), rồi thử [Simulation](/vi/docs/simulation).
 
@@ -65,7 +65,7 @@ Trong lúc chờ, dùng broker đã có hướng dẫn Community như [Binance](
 - [ ] Domain/referral đã kiểm tra; email/phone chính chủ.
 - [ ] KYC theo yêu cầu Gate đã duyệt.
 - [ ] 2FA/recovery và security log đã kiểm tra.
-- [ ] Chưa tạo API key “WolfBot” khi integration còn planned.
+- [ ] API key cho WolfBot chỉ có quyền Read/Trade và đang chạy thử với khối lượng rất nhỏ.
 - [ ] Không nạp tiền chỉ vì kỳ vọng hỗ trợ tương lai.
 
 ## Nguồn

@@ -319,7 +319,6 @@ Running on your own machine isn't just more convenient, it removes an entire cat
 - 💬 [GitHub Discussions](https://github.com/wolfbot-io/wolfbot-community/discussions) — Q&A, ideas, strategies, show & tell
 - 📣 [Telegram Group](https://t.me/wolfbot_community) — Real-time chat with other self-hosted users
 - 🐛 [GitHub Issues](https://github.com/wolfbot-io/wolfbot-community/issues) — Bug reports, feature requests, broker issues
-- 🗺️ [Public Roadmap](https://github.com/orgs/wolfbot-io/projects/1) — What we're building next
 - 🌐 [Community Website](https://community.wolfbot.io) — Full documentation & guides
 - ☁️ [WolfBot Cloud](https://wolfbot.io) — Managed WolfBot experience
 

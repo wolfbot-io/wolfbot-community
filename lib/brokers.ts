@@ -23,12 +23,14 @@ export interface Broker {
   name: string
   /** URL slug under /brokers/<slug> */
   slug: string
-  /** Support status -- all 6 are 'stable' as of v0.1.0-beta.10 */
+  /** Support status shown on the card */
   status: BrokerStatus
   /** Short market label for compact cards, e.g. "Crypto" or "Forex, Metals, Indices" */
   market: string
   /** Longer one-line description for the /brokers index page */
   desc: string
+  /** Locales that have a translated guide; unset means every locale has one. */
+  localizedIn?: string[]
 }
 
 export const BROKERS: Broker[] = [
@@ -37,6 +39,7 @@ export const BROKERS: Broker[] = [
   { name: 'BingX', slug: 'bingx', status: 'stable', market: 'Crypto', desc: 'Standard and Perpetual Futures supported.' },
   { name: 'KuCoin', slug: 'kucoin', status: 'stable', market: 'Crypto', desc: 'Wide altcoin selection. Passphrase required.' },
   { name: 'Bitget', slug: 'bitget', status: 'stable', market: 'Crypto', desc: 'Spot and Futures. Growing exchange.' },
+  { name: 'OKX', slug: 'okx', status: 'beta', market: 'Crypto', desc: 'USDT-margined Futures. Passphrase required.', localizedIn: ['vi'] },
   { name: 'MT5', slug: 'mt5', status: 'stable', market: 'Forex, Metals, Indices', desc: 'MetaTrader 5 bridge. Forex, Metals, Indices, Stocks/CFDs and more — whatever your broker offers. Windows and Linux.' },
 ]
 
@@ -50,7 +53,7 @@ export function brokerHref(broker: Pick<Broker, 'slug'>): string {
   return `/brokers/${broker.slug}`
 }
 
-export type AccountGuideAvailability = 'supported' | 'release-dependent' | 'planned'
+export type AccountGuideAvailability = 'supported' | 'experimental' | 'planned'
 
 export interface BrokerAccountGuide {
   name: string
@@ -105,15 +108,15 @@ export const BROKER_ACCOUNT_GUIDES: BrokerAccountGuide[] = [
     name: 'OKX',
     slug: 'okx',
     signupHref: 'https://okx.com/join/WOLFBOT',
-    availability: 'release-dependent',
-    description: 'Open and secure an OKX account, then confirm support in your installed release.',
+    availability: 'supported',
+    description: 'Open and secure an OKX account, then connect it with a trade-only API key and passphrase.',
   },
   {
     name: 'Gate',
     slug: 'gate',
     signupHref: 'https://www.gate.com/referral/earn-together/invite/VgBGUVBd?ref=VgBGUVBd&ref_type=103&utm_cmp=rXJBDjtJ&activity_id=1774966633270',
-    availability: 'planned',
-    description: 'Prepare a verified, secure Gate account while direct Community integration is planned.',
+    availability: 'experimental',
+    description: 'Open and secure a Gate account. The Gate futures connector is experimental: start very small and verify every order on the exchange.',
   },
   {
     name: 'HTX',

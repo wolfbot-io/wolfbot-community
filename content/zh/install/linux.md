@@ -2,7 +2,7 @@
 title: "在 Ubuntu/Linux 上安装 WolfBot Community —— 分步指南"
 description: "如何在 Ubuntu 22.04、Ubuntu 24.04 或 Debian 12 上安装 WolfBot Community。下载 .deb 安装包,开始在加密货币和 MT5 市场交易——无需命令行。"
 tested_version: "0.1.0-beta.10"
-last_updated: "2026-08-15"
+last_updated: "2027-01-02"
 platforms: ["linux"]
 category: "install"
 difficulty: "beginner"
@@ -25,7 +25,7 @@ translation_of: "install/linux"
 
 # 在 Ubuntu/Linux 上安装 WolfBot Community
 
-**已在 WolfBot Community v0.1.0-beta.10 上测试** · 最后更新: 2026-08-15 · Ubuntu 24.04 / Ubuntu 22.04 / Debian 12
+**已在 WolfBot Community v0.1.0-beta.10 上测试** · 最后更新: 2027-01-02 · Ubuntu 24.04 / Ubuntu 22.04 / Debian 12
 
 ## 本指南适合谁
 
@@ -34,7 +34,7 @@ translation_of: "install/linux"
 ## 你需要准备什么
 
 - Ubuntu 22.04 LTS、Ubuntu 24.04 LTS 或 Debian 12(64 位)
-- 至少 4 GB 内存,4 GB 可用磁盘空间
+- 至少 4 GB 内存,50 GB 可用磁盘空间
 - 网络连接
 - 你的账户密码(安装过程中会要求输入一次,这完全正常——Linux 上任何应用的安装程序都会这样要求)
 

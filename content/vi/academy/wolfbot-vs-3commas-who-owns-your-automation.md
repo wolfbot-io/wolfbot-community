@@ -9,7 +9,7 @@ difficulty: "intermediate"
 estimated_time: "9 minutes"
 lang: "vi"
 translation_of: "academy/wolfbot-vs-3commas-who-owns-your-automation"
-related_guides: ["/vi/academy/wolfbot-community-vs-3commas", "/vi/docs/trade-only-api-keys-explained", "/vi/docs/why-withdrawal-permissions-should-stay-disabled", "/vi/docs/risk-controls", "/vi/security"]
+related_guides: ["/vi/academy/wolfbot-community-vs-3commas", "/vi/docs/trade-only-api-keys-explained", "/vi/docs/why-withdrawal-permissions-should-stay-disabled", "/vi/docs/risk-controls", "/security"]
 keywords: ["3Commas thay thế", "ai sở hữu key bot giao dịch", "rủi ro key cloud bot", "bot tự lưu trữ tự chủ", "WolfBot mã nguồn mở"]
 sitemap_priority: 0.8
 ---
@@ -89,7 +89,7 @@ khi ngừng thanh toán. **WolfBot Community không có phí giấy phép nền 
 không có gì để huỷ, không bậc gói để hạ cấp, không công tắc phía nhà cung cấp
 để tắt bot của bạn. Chi phí định kỳ là phần cứng/VPS của bạn và thời gian bảo
 trì — được biến thành checklist trong [backup](/vi/docs/backup) và
-[security](/vi/security).
+[security](/security).
 
 Nếu sau này bạn muốn bản quản lý sẵn, WolfBot Cloud giữ cùng mô hình vận hành
 WolfBot với hạ tầng do WolfBot lo — bạn không bị ép chuyển sang một dòng sản

@@ -9,8 +9,8 @@ difficulty: "beginner"
 estimated_time: "5 minutes"
 lang: "vi"
 translation_of: "tools/livestream-translator"
-next_guide: "/vi/download"
-related_guides: ["/vi/tools/live-translate", "/vi/tools/meeting-translator", "/vi/security", "/vi/docs/self-hosted-explained"]
+next_guide: "/download"
+related_guides: ["/vi/tools/live-translate", "/vi/tools/meeting-translator", "/security", "/vi/docs/self-hosted-explained"]
 keywords: [
   "dịch youtube live",
   "dịch tiktok live",
@@ -93,4 +93,4 @@ Không. Nhận diện giọng nói và dịch đều chạy cục bộ trên má
 
 ## Bước tiếp theo
 
-> **[Tải WolfBot Community →](/vi/download)** rồi mở Live Translate — không đăng ký, không plugin.
+> **[Tải WolfBot Community →](/download)** rồi mở Live Translate — không đăng ký, không plugin.

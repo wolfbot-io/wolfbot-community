@@ -81,18 +81,18 @@ function generate(): string {
 
   // Static pages
   const staticPages: [string, string, string, number][] = [
-    ['/', '2026-08-11', 'daily', 1.0],
-    ['/download', '2026-08-11', 'daily', 0.95],
+    ['/', '2027-01-02', 'daily', 1.0],
+    ['/download', '2027-01-02', 'daily', 0.95],
     ['/getting-started', '2026-08-11', 'weekly', 0.9],
-    ['/features', '2026-08-11', 'monthly', 0.7],
+    ['/features', '2027-01-02', 'monthly', 0.7],
     ['/academy', '2026-10-25', 'weekly', 0.8],
     ['/vi/academy', '2026-10-25', 'weekly', 0.8],
     ['/tools', '2026-09-27', 'weekly', 0.85],
     ['/community-vs-cloud', '2026-08-11', 'monthly', 0.8],
-    ['/faq', '2026-08-11', 'monthly', 0.8],
+    ['/faq', '2027-01-02', 'monthly', 0.8],
     ['/security', '2026-08-11', 'monthly', 0.7],
     ['/privacy', '2026-11-19', 'yearly', 0.3],
-    ['/brokers', '2026-08-11', 'weekly', 0.8],
+    ['/brokers', '2027-01-02', 'weekly', 0.8],
     ['/about', '2026-08-16', 'monthly', 0.6],
     ['/support', '2026-08-16', 'monthly', 0.6],
   ]

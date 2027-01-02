@@ -2,7 +2,7 @@
 title: "How to Open a Gate Account with WolfBot: Detailed Safety Guide"
 description: "Register Gate through the WolfBot referral, complete identity verification, enable 2FA, and understand Gate's current WolfBot Community status."
 tested_version: "0.1.0-beta.10"
-last_updated: "2026-10-24"
+last_updated: "2027-01-02"
 platforms: ["windows", "linux"]
 brokers: ["gate"]
 category: "broker-account-opening"
@@ -15,7 +15,7 @@ sitemap_priority: 0.75
 
 # How to Open a Gate Account with WolfBot
 
-> **WolfBot status:** Direct Gate connectivity in WolfBot Community is currently **planned**. This guide creates and secures the account; it does not imply current connection support.
+> **WolfBot status:** The Gate futures connector in WolfBot Community is **experimental**: it has not yet been tested end to end with a live key. This guide creates and secures the account.
 
 **[Open the WolfBot Gate registration page →](https://www.gate.com/referral/earn-together/invite/VgBGUVBd?ref=VgBGUVBd&ref_type=103&utm_cmp=rXJBDjtJ&activity_id=1774966633270)**
 
@@ -54,7 +54,7 @@ sitemap_priority: 0.75
 
 ## Do not create a WolfBot API yet
 
-While Gate integration is **planned**, an early API key only increases attack surface. Wait for a published `/brokers/gate` page and release capability. Then create a fresh WolfBot-only key with Read/Trade only and **Withdrawal/Transfer disabled**.
+Because the Gate connector is **experimental**, only create an API key when you intend to use it. Create a fresh WolfBot-only key with Perpetual Futures Read/Trade and **Withdrawal/Transfer disabled**, start with a very small size and check every order and TP/SL on Gate itself.
 
 Meanwhile, use a documented Community broker such as [Binance](/brokers/binance), [Bybit](/brokers/bybit), or [Bitget](/brokers/bitget), and start with [Simulation](/docs/simulation).
 
@@ -63,7 +63,7 @@ Meanwhile, use a documented Community broker such as [Binance](/brokers/binance)
 - [ ] Domain/referral verified; contact details are yours.
 - [ ] Gate-required KYC approved.
 - [ ] 2FA/recovery and security activity checked.
-- [ ] No WolfBot API created while integration remains planned.
+- [ ] Any WolfBot API key is Read/Trade only, and you are testing with a very small size.
 - [ ] No deposit made solely on expected future support.
 
 ## Official references

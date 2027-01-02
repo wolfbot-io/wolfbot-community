@@ -80,7 +80,7 @@ không sở hữu nó.
 
 Sở hữu dữ liệu nghĩa là bạn chịu trách nhiệm: sao lưu, sức khoẻ ổ cứng và bảo
 mật truy cập là việc của bạn. WolfBot biến việc đó thành checklist
-([backup](/vi/docs/backup), [security](/vi/security), bảo trì tuần) — cái giá
+([backup](/vi/docs/backup), [security](/security), bảo trì tuần) — cái giá
 của việc không phụ thuộc máy chủ người khác cho trí nhớ của bạn.
 
 ## Kết luận

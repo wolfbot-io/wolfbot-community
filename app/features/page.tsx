@@ -11,7 +11,7 @@ const FEATURES: { icon: string; title: string; desc: string; href?: string }[] =
   {
     icon: '🌐',
     title: 'Unified Markets',
-    desc: 'Crypto exchanges and MT5 in one platform — trade Binance, Bybit, BingX, KuCoin, Bitget and MT5 (forex, gold, indices) without switching tools.',
+    desc: 'Crypto exchanges and MT5 in one platform — trade Binance, Bybit, BingX, KuCoin, Bitget, OKX and MT5 (forex, gold, indices) without switching tools.',
     href: '/brokers',
   },
   {
@@ -46,8 +46,8 @@ const FEATURES: { icon: string; title: string; desc: string; href?: string }[] =
   },
   {
     icon: '🤖',
-    title: 'Automation',
-    desc: 'Run multi-strategy bots, wire in TradingView signals, and chain pipelines without hand-managing each order.',
+    title: 'Strategy Builder & Automation',
+    desc: 'Build your own bot rules in the Strategy Builder, run several bots and wire in TradingView signals.',
     href: '/docs/strategy-builder-workflow',
   },
   {

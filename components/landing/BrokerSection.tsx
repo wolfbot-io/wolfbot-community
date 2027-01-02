@@ -13,11 +13,11 @@ export function BrokerSection({ copy, locale }: LocaleProps) {
       <p className="text-center mb-12 max-w-lg mx-auto" style={{ color: '#94A3B8' }}>
         {c.brokersSubtitle || 'One platform across modern digital markets and traditional financial markets.'}
       </p>
-      <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 max-w-4xl mx-auto">
+      <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-7 gap-4 max-w-5xl mx-auto">
         {BROKERS.map((b) => (
           <Link
             key={b.slug}
-            href={localizeHref(brokerHref(b), locale ?? null)}
+            href={localizeHref(brokerHref(b), locale && (b.localizedIn?.includes(locale) ?? true) ? locale : null)}
             className="rounded-xl p-4 text-center border card-hover"
             style={{ background: '#0F172A', borderColor: 'rgba(255,255,255,0.07)' }}
           >

@@ -9,8 +9,8 @@ difficulty: "beginner"
 estimated_time: "6 minutes"
 lang: "vi"
 translation_of: "tools/document-translator"
-next_guide: "/vi/download"
-related_guides: ["/vi/tools/live-translate", "/vi/tools/text-translator", "/vi/security", "/vi/docs/self-hosted-explained"]
+next_guide: "/download"
+related_guides: ["/vi/tools/live-translate", "/vi/tools/text-translator", "/security", "/vi/docs/self-hosted-explained"]
 keywords: [
   "dịch tài liệu miễn phí",
   "dịch file docx cục bộ",
@@ -93,4 +93,4 @@ Chưa. PDF dạng văn bản dịch được; ảnh quét cần OCR.
 
 ## Bước tiếp theo
 
-> **[Tải WolfBot Community →](/vi/download)** rồi mở Live Translate → Documents — không đăng ký, không cần cài thêm ứng dụng nào.
+> **[Tải WolfBot Community →](/download)** rồi mở Live Translate → Documents — không đăng ký, không cần cài thêm ứng dụng nào.

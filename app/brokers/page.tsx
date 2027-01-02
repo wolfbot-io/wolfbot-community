@@ -6,13 +6,13 @@ import { TrackedLink } from '@/components/analytics/TrackedLink'
 
 export const metadata: Metadata = {
   title: 'Supported Brokers & Crypto Exchange Account Guides — WolfBot Community',
-  description: 'Connect WolfBot Community to Binance, Bybit, BingX, KuCoin, Bitget and MT5. Follow detailed account-opening guides for Bitget, OKX, Gate and other crypto exchanges.',
+  description: 'Connect WolfBot Community to Binance, Bybit, BingX, KuCoin, Bitget, OKX and MT5. Follow detailed account-opening guides for OKX, Gate, HTX and other crypto exchanges.',
   alternates: { canonical: 'https://community.wolfbot.io/brokers' },
 }
 
 const ACCOUNT_STATUS = {
   supported: { label: 'Connect now', color: '#10B981', background: 'rgba(16,185,129,0.12)' },
-  'release-dependent': { label: 'Check your release', color: '#38BDF8', background: 'rgba(56,189,248,0.12)' },
+  experimental: { label: 'Experimental connector', color: '#38BDF8', background: 'rgba(56,189,248,0.12)' },
   planned: { label: 'Integration planned', color: '#F59E0B', background: 'rgba(245,158,11,0.12)' },
 } as const
 

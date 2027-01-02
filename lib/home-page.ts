@@ -165,7 +165,7 @@ export const HOME_COPY: Record<string, HomeCopy> = {
     metaDescription:
       'Free self-hosted unified trading platform for Windows and Linux. Connect crypto exchanges, futures, MT5 markets and TradingView alerts through one intelligent interface.',
     stripPublicPreview: 'LATEST PUBLIC RELEASE',
-    stripReleaseAvailable: 'WolfBot Community v0.1.0-beta.11 is available',
+    stripReleaseAvailable: 'WolfBot Community v0.1.0-beta.27 is available',
     stripSeeRelease: 'See release →',
     heroBadge: 'WolfBot Community by WolfBot.io · Free & Self-Hosted',
     heroTitle1: 'Free Self-Hosted Trading Platform for Crypto, Futures & MT5',
@@ -296,7 +296,7 @@ export const HOME_COPY: Record<string, HomeCopy> = {
       },
       {
         q: 'Which markets does WolfBot support?',
-        a: 'Crypto (Binance, Bybit, BingX, KuCoin, Bitget), Crypto Futures, and MT5 markets (Forex, Gold, Indices, Stocks/CFDs). One platform across modern and traditional finance.',
+        a: 'Crypto (Binance, Bybit, BingX, KuCoin, Bitget, OKX), Crypto Futures, and MT5 markets (Forex, Gold, Indices, Stocks/CFDs). One platform across modern and traditional finance.',
       },
       {
         q: 'Is WolfBot Community free?',
@@ -304,7 +304,7 @@ export const HOME_COPY: Record<string, HomeCopy> = {
       },
       {
         q: 'How do I install it?',
-        a: 'Download the installer from the Download page and run it. The current release includes signed Linux .deb and .run installers; the Windows Setup.exe path is documented and planned for a follow-up release.',
+        a: 'Download the installer from the Download page and run it. The current release includes signed Linux .deb and .run installers, and a Windows .exe installer (public preview, not code-signed yet).',
       },
       {
         q: 'Do I need a VPS or a cloud server?',
@@ -343,7 +343,7 @@ export const HOME_COPY: Record<string, HomeCopy> = {
     metaDescription:
       'Nền tảng giao dịch hợp nhất, tự lưu trữ, miễn phí dành cho Windows và Linux. Kết nối sàn crypto, futures và thị trường MT5 qua một giao diện thông minh duy nhất.',
     stripPublicPreview: 'BẢN XEM TRƯỚC CÔNG KHAI',
-    stripReleaseAvailable: 'WolfBot Community v0.1.0-beta.11 đã có sẵn',
+    stripReleaseAvailable: 'WolfBot Community v0.1.0-beta.27 đã có sẵn',
     stripSeeRelease: 'Xem bản phát hành →',
     heroBadge: 'WolfBot Community by WolfBot.io · Miễn Phí & Tự Lưu Trữ',
     heroTitle1: 'Nền tảng giao dịch tự lưu trữ miễn phí cho Crypto, Futures & MT5',
@@ -473,7 +473,7 @@ export const HOME_COPY: Record<string, HomeCopy> = {
       },
       {
         q: 'WolfBot hỗ trợ những thị trường nào?',
-        a: 'Crypto (Binance, Bybit, BingX, KuCoin, Bitget), Crypto Futures và thị trường MT5 (Forex, Vàng, Chỉ số, Cổ phiếu/CFD). Một nền tảng trên cả tài chính hiện đại lẫn truyền thống.',
+        a: 'Crypto (Binance, Bybit, BingX, KuCoin, Bitget, OKX), Crypto Futures và thị trường MT5 (Forex, Vàng, Chỉ số, Cổ phiếu/CFD). Một nền tảng trên cả tài chính hiện đại lẫn truyền thống.',
       },
       {
         q: 'WolfBot Community có miễn phí không?',
@@ -481,7 +481,7 @@ export const HOME_COPY: Record<string, HomeCopy> = {
       },
       {
         q: 'Tôi cài đặt như thế nào?',
-        a: 'Tải bộ cài từ trang Download và chạy nó. Linux cung cấp tệp .deb tự thiết lập Docker cho bạn; Windows Setup.exe đã được ghi lại và sẽ ra mắt trong bản kế tiếp. Không cần kinh nghiệm terminal hay Docker.',
+        a: 'Tải bộ cài từ trang Download và chạy nó. Linux cung cấp tệp .deb tự thiết lập Docker cho bạn; Windows có bộ cài .exe (bản xem trước công khai, chưa được ký số). Không cần kinh nghiệm terminal hay Docker.',
       },
       {
         q: 'Tôi có cần VPS hoặc máy chủ cloud không?',
@@ -520,7 +520,7 @@ export const HOME_COPY: Record<string, HomeCopy> = {
     metaDescription:
       '适用于 Windows 和 Linux 的免费自托管统一交易平台。通过一个智能界面连接加密货币交易所、期货和 MT5 市场。',
     stripPublicPreview: '公开预览',
-    stripReleaseAvailable: 'WolfBot Community v0.1.0-beta.10 现已可用',
+    stripReleaseAvailable: 'WolfBot Community v0.1.0-beta.27 现已可用',
     stripSeeRelease: '查看发布 →',
     heroBadge: 'WolfBot Community by WolfBot.io · 免费与自托管',
     heroTitle1: '加密货币、期货和 MT5 的免费自托管交易平台',
@@ -649,7 +649,7 @@ export const HOME_COPY: Record<string, HomeCopy> = {
       },
       {
         q: '如何安装？',
-        a: '从下载页面下载安装程序并运行。Linux 附带 .deb，可自动为您设置 Docker；Windows Setup.exe 已记录并将随后续版本发布。无需终端或 Docker 经验。',
+        a: '从下载页面下载安装程序并运行。Linux 附带 .deb，可自动为您设置 Docker；Windows 提供 .exe 安装程序（公开预览版，尚未进行代码签名）。无需终端或 Docker 经验。',
       },
       {
         q: '我需要 VPS 或云服务器吗？',
@@ -688,7 +688,7 @@ export const HOME_COPY: Record<string, HomeCopy> = {
     metaDescription:
       'Plataforma de trading unificada, gratuita e auto-hospedada para Windows e Linux. Conecte exchanges de cripto, futuros e mercados MT5 por meio de uma interface inteligente.',
     stripPublicPreview: 'PRÉVIA PÚBLICA',
-    stripReleaseAvailable: 'WolfBot Community v0.1.0-beta.10 está disponível',
+    stripReleaseAvailable: 'WolfBot Community v0.1.0-beta.27 está disponível',
     stripSeeRelease: 'Ver lançamento →',
     heroBadge: 'WolfBot Community by WolfBot.io · Grátis e Auto-Hospedado',
     heroTitle1: 'Plataforma de trading auto-hospedada e gratuita para Cripto, Futuros e MT5',
@@ -810,7 +810,7 @@ export const HOME_COPY: Record<string, HomeCopy> = {
       },
       {
         q: 'Quais mercados o WolfBot suporta?',
-        a: 'Cripto (Binance, Bybit, BingX, KuCoin, Bitget), Futuros de Cripto e mercados MT5 (Forex, Ouro, Índices, Ações/CFDs). Uma plataforma em finanças modernas e tradicionais.',
+        a: 'Cripto (Binance, Bybit, BingX, KuCoin, Bitget, OKX), Futuros de Cripto e mercados MT5 (Forex, Ouro, Índices, Ações/CFDs). Uma plataforma em finanças modernas e tradicionais.',
       },
       {
         q: 'O WolfBot Community é gratuito?',
@@ -818,7 +818,7 @@ export const HOME_COPY: Record<string, HomeCopy> = {
       },
       {
         q: 'Como instalo?',
-        a: 'Baixe o instalador da página de Download e execute-o. O Linux vem com um .deb que configura o Docker para você automaticamente; o Windows Setup.exe está documentado e chegará em um próximo lançamento. Não é preciso experiência com terminal ou Docker.',
+        a: 'Baixe o instalador da página de Download e execute-o. O Linux vem com um .deb que configura o Docker para você automaticamente; o Windows tem um instalador .exe (prévia pública, ainda sem assinatura de código). Não é preciso experiência com terminal ou Docker.',
       },
       {
         q: 'Preciso de VPS ou servidor cloud?',
@@ -857,7 +857,7 @@ export const HOME_COPY: Record<string, HomeCopy> = {
     metaDescription:
       'Бесплатная единая торговая платформа для Windows и Linux. Подключите криптобиржи, фьючерсы и рынки MT5 через один интеллектуальный интерфейс.',
     stripPublicPreview: 'ПУБЛИЧНАЯ ПРЕДПРОСМОТР',
-    stripReleaseAvailable: 'WolfBot Community v0.1.0-beta.10 доступен',
+    stripReleaseAvailable: 'WolfBot Community v0.1.0-beta.27 доступен',
     stripSeeRelease: 'Смотреть релиз →',
     heroBadge: 'WolfBot Community by WolfBot.io · Бесплатно и cамохостинг',
     heroTitle1: 'Бесплатная торговля с собственным хостингом для крипты, фьючерсов и MT5',
@@ -979,7 +979,7 @@ export const HOME_COPY: Record<string, HomeCopy> = {
       },
       {
         q: 'Какие рынки поддерживает WolfBot?',
-        a: 'Крипта (Binance, Bybit, BingX, KuCoin, Bitget), крипто-фьючерсы и рынки MT5 (Forex, золото, индексы, акции/CFD). Одна платформа для современной и традиционной финансов.',
+        a: 'Крипта (Binance, Bybit, BingX, KuCoin, Bitget, OKX), крипто-фьючерсы и рынки MT5 (Forex, золото, индексы, акции/CFD). Одна платформа для современной и традиционной финансов.',
       },
       {
         q: 'WolfBot Community бесплатен?',
@@ -987,7 +987,7 @@ export const HOME_COPY: Record<string, HomeCopy> = {
       },
       {
         q: 'Как его установить?',
-        a: 'Скачайте установщик со страницы Download и запустите его. Linux поставляется с .deb, который автоматически настраивает Docker; Windows Setup.exe задокументирован и появится в следующем релизе. Опыт работы с терминалом или Docker не требуется.',
+        a: 'Скачайте установщик со страницы Download и запустите его. Linux поставляется с .deb, который автоматически настраивает Docker; Для Windows есть установщик .exe (публичная предварительная версия, пока без подписи кода). Опыт работы с терминалом или Docker не требуется.',
       },
       {
         q: 'Нужен ли мне VPS или облачный сервер?',
@@ -1026,7 +1026,7 @@ export const HOME_COPY: Record<string, HomeCopy> = {
     metaDescription:
       'Kostenlose, selbstgehostete, einheitliche Trading-Plattform für Windows und Linux. Verbinden Sie Krypto-Börsen, Futures und MT5-Märkte über eine intelligente Oberfläche.',
     stripPublicPreview: 'LATEST PUBLIC RELEASE',
-    stripReleaseAvailable: 'WolfBot Community v0.1.0-beta.10 ist verfügbar',
+    stripReleaseAvailable: 'WolfBot Community v0.1.0-beta.27 ist verfügbar',
     stripSeeRelease: 'Release ansehen →',
     heroBadge: 'WolfBot Community by WolfBot.io · Kostenlos & selbstgehostet',
     heroTitle1: 'Kostenlose selbst gehostete Trading-Plattform für Krypto, Futures & MT5',
@@ -1148,7 +1148,7 @@ export const HOME_COPY: Record<string, HomeCopy> = {
       },
       {
         q: 'Welche Märkte unterstützt WolfBot?',
-        a: 'Krypto (Binance, Bybit, BingX, KuCoin, Bitget), Krypto-Futures und MT5-Märkte (Forex, Gold, Indizes, Aktien/CFDs). Eine Plattform für moderne und traditionelle Finanzen.',
+        a: 'Krypto (Binance, Bybit, BingX, KuCoin, Bitget, OKX), Krypto-Futures und MT5-Märkte (Forex, Gold, Indizes, Aktien/CFDs). Eine Plattform für moderne und traditionelle Finanzen.',
       },
       {
         q: 'Ist WolfBot Community kostenlos?',
@@ -1156,7 +1156,7 @@ export const HOME_COPY: Record<string, HomeCopy> = {
       },
       {
         q: 'Wie installiere ich es?',
-        a: 'Laden Sie den Installer von der Download-Seite herunter und führen Sie ihn aus. Linux liefert eine .deb, die Docker automatisch einrichtet; Windows Setup.exe ist dokumentiert und kommt in einem Folge-Release. Kein Terminal- oder Docker-Wissen nötig.',
+        a: 'Laden Sie den Installer von der Download-Seite herunter und führen Sie ihn aus. Linux liefert eine .deb, die Docker automatisch einrichtet; Für Windows gibt es einen .exe-Installer (öffentliche Vorschau, noch nicht code-signiert). Kein Terminal- oder Docker-Wissen nötig.',
       },
       {
         q: 'Brauche ich eine VPS oder einen Cloud-Server?',
@@ -1195,7 +1195,7 @@ export const HOME_COPY: Record<string, HomeCopy> = {
     metaDescription:
       'Windows と Linux に対応した無料のセルフホスト型統合取引プラットフォーム。暗号資産取引所、先物、MT5市場をひとつのスマートなインターフェースで接続します。',
     stripPublicPreview: 'パブリックプレビュー',
-    stripReleaseAvailable: 'WolfBot Community v0.1.0-beta.10 が利用可能になりました',
+    stripReleaseAvailable: 'WolfBot Community v0.1.0-beta.27 が利用可能になりました',
     stripSeeRelease: 'リリースを見る →',
     heroBadge: 'WolfBot Community by WolfBot.io · 無料＆セルフホスト',
     heroTitle1: '暗号資産・先物・MT5の無料セルフホスト型トレーディングプラットフォーム',
@@ -1325,7 +1325,7 @@ export const HOME_COPY: Record<string, HomeCopy> = {
       },
       {
         q: 'どうやってインストールしますか？',
-        a: 'ダウンロードページからインストーラーを取得して実行します。Linux は .deb を提供し Docker を自動設定します。Windows 版 Setup.exe はドキュメント化済みで、次のリリースで提供予定です。ターミナルや Docker の経験は不要です。',
+        a: 'ダウンロードページからインストーラーを取得して実行します。Linux は .deb を提供し Docker を自動設定します。Windows 版は .exe インストーラーがあります（パブリックプレビュー、コード署名はまだありません）。ターミナルや Docker の経験は不要です。',
       },
       {
         q: 'VPS やクラウドサーバーは必要ですか？',
@@ -1364,7 +1364,7 @@ export const HOME_COPY: Record<string, HomeCopy> = {
     metaDescription:
       'Windows와 Linux를 위한 무료 자체 호스팅 통합 거래 플랫폼. 하나의 지능적인 인터페이스로 암호화폐 거래소, 선물, MT5 시장을 연결합니다.',
     stripPublicPreview: '공개 미리보기',
-    stripReleaseAvailable: 'WolfBot Community v0.1.0-beta.10 사용 가능',
+    stripReleaseAvailable: 'WolfBot Community v0.1.0-beta.27 사용 가능',
     stripSeeRelease: '릴리스 보기 →',
     heroBadge: 'WolfBot Community by WolfBot.io · 무료 및 자체 호스팅',
     heroTitle1: '암호화폐, 선물 및 MT5를 위한 무료 자체 호스팅 거래 플랫폼',
@@ -1485,7 +1485,7 @@ export const HOME_COPY: Record<string, HomeCopy> = {
       },
       {
         q: 'WolfBot은 어떤 시장을 지원하나요?',
-        a: '암호화폐(Binance, Bybit, BingX, KuCoin, Bitget), 암호화폐 선물, MT5 시장(Forex, 금, 지수, 주식/CFD). 현대 금융과 전통 금융을 하나의 플랫폼으로.',
+        a: '암호화폐(Binance, Bybit, BingX, KuCoin, Bitget, OKX), 암호화폐 선물, MT5 시장(Forex, 금, 지수, 주식/CFD). 현대 금융과 전통 금융을 하나의 플랫폼으로.',
       },
       {
         q: 'WolfBot Community는 무료인가요?',
@@ -1493,7 +1493,7 @@ export const HOME_COPY: Record<string, HomeCopy> = {
       },
       {
         q: '어떻게 설치하나요?',
-        a: '다운로드 페이지에서 설치 프로그램을 받아 실행하세요. Linux는 Docker를 자동으로 설정하는 .deb를 제공합니다. Windows Setup.exe는 문서화되어 있으며 후속 릴리스에서 제공됩니다. 터미널이나 Docker 경험이 필요 없습니다.',
+        a: '다운로드 페이지에서 설치 프로그램을 받아 실행하세요. Linux는 Docker를 자동으로 설정하는 .deb를 제공합니다. Windows는 .exe 설치 프로그램을 제공합니다(공개 프리뷰, 아직 코드 서명 없음). 터미널이나 Docker 경험이 필요 없습니다.',
       },
       {
         q: 'VPS나 클라우드 서버가 필요한가요?',
@@ -1532,7 +1532,7 @@ export const HOME_COPY: Record<string, HomeCopy> = {
     metaDescription:
       'Windows और Linux के लिए मुफ़्त सेल्फ-होस्टेड एकीकृत ट्रेडिंग प्लेटफ़ॉर्म। एक स्मार्ट इंटरफ़ेस से क्रिप्टो एक्सचेंज, फ्यूचर्स और MT5 बाज़ारों को जोड़ें।',
     stripPublicPreview: 'सार्वजनिक प्रीव्यू',
-    stripReleaseAvailable: 'WolfBot Community v0.1.0-beta.10 उपलब्ध है',
+    stripReleaseAvailable: 'WolfBot Community v0.1.0-beta.27 उपलब्ध है',
     stripSeeRelease: 'रिलीज़ देखें →',
     heroBadge: 'WolfBot Community by WolfBot.io · निःशुल्क और सेल्फ-होस्टेड',
     heroTitle1: 'क्रिप्टो, फ़्यूचर्स और MT5 के लिए निःशुल्क सेल्फ-होस्टेड ट्रेडिंग प्लेटफ़ॉर्म',
@@ -1653,7 +1653,7 @@ export const HOME_COPY: Record<string, HomeCopy> = {
       },
       {
         q: 'WolfBot किन बाज़ारों को सपोर्ट करता है?',
-        a: 'क्रिप्टो (Binance, Bybit, BingX, KuCoin, Bitget), क्रिप्टो फ्यूचर्स और MT5 बाज़ार (फॉरेक्स, सोना, इंडेक्स, स्टॉक/सीएफडी)। आधुनिक और पारंपरिक वित्त के लिए एक प्लेटफ़ॉर्म।',
+        a: 'क्रिप्टो (Binance, Bybit, BingX, KuCoin, Bitget, OKX), क्रिप्टो फ्यूचर्स और MT5 बाज़ार (फॉरेक्स, सोना, इंडेक्स, स्टॉक/सीएफडी)। आधुनिक और पारंपरिक वित्त के लिए एक प्लेटफ़ॉर्म।',
       },
       {
         q: 'क्या WolfBot Community मुफ़्त है?',
@@ -1661,7 +1661,7 @@ export const HOME_COPY: Record<string, HomeCopy> = {
       },
       {
         q: 'मैं इसे कैसे इंस्टॉल करूँ?',
-        a: 'डाउनलोड पृष्ठ से इंस्टॉलर डाउनलोड करें और चलाएँ। Linux एक .deb देता है जो Docker को स्वचालित रूप से सेट करता है; Windows Setup.exe दर्ज किया गया है और अगले रिलीज़ में आ रहा है। टर्मिनल या Docker का अनुभव आवश्यक नहीं।',
+        a: 'डाउनलोड पृष्ठ से इंस्टॉलर डाउनलोड करें और चलाएँ। Linux एक .deb देता है जो Docker को स्वचालित रूप से सेट करता है; Windows के लिए .exe इंस्टॉलर उपलब्ध है (सार्वजनिक प्रीव्यू, अभी कोड-साइन नहीं)। टर्मिनल या Docker का अनुभव आवश्यक नहीं।',
       },
       {
         q: 'क्या मुझे VPS या क्लाउड सर्वर चाहिए?',

@@ -90,6 +90,5 @@ Users deeply invested in 3Commas DCA/Grid/Signal presets may find staying conven
 
 - [Supported exchanges/features](https://help.3commas.io/en/articles/3108964-available-exchanges-and-supported-features)
 - [Subscription plans](https://help.3commas.io/en/articles/8420093-available-subscription-plans)
-- [Bot documentation](https://help.3commas.io/en/collections/3181349-bots-signal-dca-grid)
 
 Reviewed 2026-09-01. Capabilities vary by release, broker, region, and plan; verify the live capability before deployment.

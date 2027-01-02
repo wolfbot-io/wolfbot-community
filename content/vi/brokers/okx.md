@@ -2,7 +2,7 @@
 title: "Kết nối OKX với WolfBot Community — Từng bước"
 description: "Kết nối OKX với WolfBot Community: tạo API key quyền Read + Trade kèm passphrase, giữ Withdraw tắt và kiểm tra kết nối an toàn."
 tested_version: "0.1.0-beta.16"
-last_updated: "2026-11-01"
+last_updated: "2027-01-02"
 platforms: ["windows", "linux"]
 brokers: ["okx"]
 category: "broker-setup"
@@ -16,9 +16,9 @@ sitemap_priority: 0.80
 ---
 # Kết nối OKX với WolfBot Community
 
-**Đã kiểm thử với WolfBot Community v0.1.0-beta.16** · Cập nhật lần cuối: 2026-11-01
+**Đã kiểm thử với WolfBot Community v0.1.0-beta.16** · Cập nhật lần cuối: 2027-01-02
 
-**Trạng thái hỗ trợ OKX:** Phụ thuộc bản phát hành. OKX được thêm vào Account Connect từ v0.1.0-beta.16. Hãy mở **Exchange Accounts → Add Account** trong bản bạn đã cài: nếu có OKX trong danh sách thì làm theo hướng dẫn này; nếu chưa có, hãy cập nhật WolfBot trước.
+**Trạng thái hỗ trợ OKX:** Được hỗ trợ (beta), futures ký quỹ USDT. OKX có trong Account Connect từ v0.1.0-beta.16; nếu chưa thấy ở **Exchange Accounts → Add Account**, hãy cập nhật WolfBot.
 
 > **Chưa có tài khoản OKX?** Bắt đầu với [hướng dẫn mở tài khoản OKX](/vi/brokers/open-okx-account). Bài viết chỉ cách đăng ký, xác minh danh tính và bảo mật bằng authenticator.
 

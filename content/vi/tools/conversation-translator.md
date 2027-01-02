@@ -9,8 +9,8 @@ difficulty: "beginner"
 estimated_time: "4 minutes"
 lang: "vi"
 translation_of: "tools/conversation-translator"
-next_guide: "/vi/download"
-related_guides: ["/vi/tools/live-translate", "/vi/tools/text-translator", "/vi/security", "/vi/docs/self-hosted-explained"]
+next_guide: "/download"
+related_guides: ["/vi/tools/live-translate", "/vi/tools/text-translator", "/security", "/vi/docs/self-hosted-explained"]
 keywords: [
   "dịch hội thoại hai chiều",
   "công cụ dịch hội thoại miễn phí",
@@ -92,4 +92,4 @@ Chế độ hai chiều là gõ chữ. Âm thanh nói do chế độ giọng nó
 
 ## Bước tiếp theo
 
-> **[Tải WolfBot Community →](/vi/download)** rồi mở Live Translate → Two-way — không đăng ký, không cần cài thêm ứng dụng nào.
+> **[Tải WolfBot Community →](/download)** rồi mở Live Translate → Two-way — không đăng ký, không cần cài thêm ứng dụng nào.

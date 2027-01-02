@@ -9,8 +9,8 @@ difficulty: "beginner"
 estimated_time: "5 minutes"
 lang: "vi"
 translation_of: "tools/text-translator"
-next_guide: "/vi/download"
-related_guides: ["/vi/tools/live-translate", "/vi/tools/document-translator", "/vi/security", "/vi/docs/self-hosted-explained"]
+next_guide: "/download"
+related_guides: ["/vi/tools/live-translate", "/vi/tools/document-translator", "/security", "/vi/docs/self-hosted-explained"]
 keywords: [
   "dịch văn bản realtime",
   "công cụ dịch văn bản miễn phí",
@@ -90,4 +90,4 @@ Không cần để dịch. Sau khi cài mô hình cục bộ, việc dịch khô
 
 ## Bước tiếp theo
 
-> **[Tải WolfBot Community →](/vi/download)** rồi mở Live Translate từ thanh bên — không đăng ký, không cần cài thêm ứng dụng nào.
+> **[Tải WolfBot Community →](/download)** rồi mở Live Translate từ thanh bên — không đăng ký, không cần cài thêm ứng dụng nào.

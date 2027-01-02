@@ -2,7 +2,7 @@
 title: "Cài đặt WolfBot Community trên Ubuntu/Linux — Từng bước"
 description: "Cách cài WolfBot Community trên Ubuntu 22.04, Ubuntu 24.04, hoặc Debian 12. Tải gói .deb và bắt đầu giao dịch trên thị trường crypto và MT5 — không cần dòng lệnh."
 tested_version: "0.1.0-beta.10"
-last_updated: "2026-08-12"
+last_updated: "2027-01-02"
 platforms: ["linux"]
 category: "install"
 difficulty: "beginner"
@@ -25,7 +25,7 @@ sitemap_priority: 0.9
 
 # Cài đặt WolfBot Community trên Ubuntu/Linux
 
-**Đã kiểm thử với WolfBot Community v0.1.0-beta.10** · Cập nhật lần cuối: 2026-08-12 · Ubuntu 24.04 / Ubuntu 22.04 / Debian 12
+**Đã kiểm thử với WolfBot Community v0.1.0-beta.10** · Cập nhật lần cuối: 2027-01-02 · Ubuntu 24.04 / Ubuntu 22.04 / Debian 12
 
 ## Hướng dẫn này dành cho ai
 
@@ -37,7 +37,7 @@ ai thích dùng.
 ## Bạn cần gì
 
 - Ubuntu 22.04 LTS, Ubuntu 24.04 LTS, hoặc Debian 12 (64-bit)
-- Ít nhất 4 GB RAM, 4 GB dung lượng đĩa trống
+- Ít nhất 4 GB RAM, 50 GB dung lượng đĩa trống
 - Kết nối internet
 - Mật khẩu tài khoản của bạn (bạn sẽ được hỏi một lần, để cho phép cài đặt —
   điều này hoàn toàn bình thường, mọi trình cài ứng dụng trên Linux đều hỏi)
