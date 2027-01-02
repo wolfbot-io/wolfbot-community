@@ -1,7 +1,7 @@
 ---
 title: "Trạng thái WolfBot Community"
 description: "Trạng thái hiện tại của WolfBot Community — thị trường được hỗ trợ, khả dụng nền tảng, vấn đề đã biết, và lộ trình."
-tested_version: "0.1.0-beta.26"
+tested_version: "0.1.0-beta.27"
 last_updated: "2027-01-02"
 category: "status"
 difficulty: "beginner"
@@ -20,8 +20,8 @@ sitemap_priority: 0.60
 |---|---|---|
 | Website (community.wolfbot.io) | 🟢 Trực tuyến | Next.js 14, Cloudflare Pages |
 | Kho GitHub | 🟢 Hoạt động | github.com/wolfbot-io/wolfbot-community |
-| Bộ cài Linux | 🟢 Ổn định | Ubuntu 22.04+, Debian 12, .deb, v0.1.0-beta.26 |
-| Bộ cài Windows | 🟡 Beta công khai (v0.1.0-beta.20, bản Docker) | `WolfBot-Setup-0.1.0-beta.20-windows-amd64.exe`; chưa ký code nên Windows SmartScreen hiện cảnh báo nhà phát hành không xác định; mới thử trên Windows 11, chưa thử trên máy sạch và Windows 10 |
+| Bộ cài Linux | 🟢 Ổn định | Ubuntu 22.04+, Debian 12, .deb, v0.1.0-beta.27 |
+| Bộ cài Windows | 🟡 Beta công khai (v0.1.0-beta.27, bản Docker) | `WolfBot-Setup-0.1.0-beta.27-windows-amd64.exe`; chưa ký code nên Windows SmartScreen hiện cảnh báo nhà phát hành không xác định; phiên bản này chưa thử trên Windows (v0.1.0-beta.20 đã thử trên Windows 11) |
 | MT5 Bridge (Linux) | 🟢 Ổn định | Container terminal tích hợp, truy cập VNC qua trình duyệt |
 
 ## Thị trường được hỗ trợ
@@ -60,11 +60,11 @@ sitemap_priority: 0.60
 
 ## Phiên bản hiện tại
 
-- **Bản phát hành công khai mới nhất:** v0.1.0-beta.26 (Linux)
+- **Bản phát hành công khai mới nhất:** v0.1.0-beta.27 (Linux)
 - **Kênh:** phát hành công khai
 - **Ngày phát hành:** 2027-01-02
-- **Ghi chú phát hành:** [v0.1.0-beta.26](/vi/releases/0.1.0-beta.26)
-- **Windows:** trình cài bản Docker ra từ v0.1.0-beta.20 (cùng WolfBot với Linux) vẫn là phiên bản Windows hiện hành; các thay đổi sau v0.1.0-beta.20 hiện chỉ có trên Linux — xem [ghi chú phát hành v0.1.0-beta.20](/vi/releases/0.1.0-beta.20) và [hướng dẫn cài trên Windows](/vi/install/windows)
+- **Ghi chú phát hành:** [v0.1.0-beta.27](/vi/releases/0.1.0-beta.27)
+- **Windows:** trình cài bản Docker là v0.1.0-beta.27 (cùng WolfBot với Linux). Bản này chưa được thử trên Windows; bản đã thử gần nhất là [v0.1.0-beta.20](https://github.com/wolfbot-io/wolfbot-community/releases/download/v0.1.0-beta.20/WolfBot-Setup-0.1.0-beta.20-windows-amd64.exe) — xem [hướng dẫn cài trên Windows](/vi/install/windows)
 
 ## Vấn đề đã biết
 

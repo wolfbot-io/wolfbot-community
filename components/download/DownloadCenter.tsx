@@ -15,12 +15,12 @@ import { MobileDownloadNotice } from '@/components/download/MobileDownloadNotice
 // frontmatter pattern already used elsewhere on this site -- this repo has
 // no server-side rendering to look this up dynamically, see
 // next.config.mjs output: 'export').
-const RELEASE_TAG = 'v0.1.0-beta.26'
-const RELEASE_VERSION_LABEL = '0.1.0-beta.26'
+const RELEASE_TAG = 'v0.1.0-beta.27'
+const RELEASE_VERSION_LABEL = '0.1.0-beta.27'
 const RELEASE_DATE = '2027-01-02'
-const LINUX_DEB_SHA256 = '72af4c1b90693c2e8dff6ca7db6324dec80da216faded85fce376a516aacf638'
+const LINUX_DEB_SHA256 = '2ebc3601fff29afa205a5197f0937fd600305ec55112d2a8471d66adfdb07b4d'
 const LINUX_DEB_SIZE_MB = '~87'
-const LINUX_RUN_SHA256 = '97018a6e8035b50e7493b2d1f0007e942aea8fb51d7d6a12b5743196595c39e9'
+const LINUX_RUN_SHA256 = '43301f34d43695dc0f3f594c8af19662e4625d8367239cdbb2e45ccee4223828'
 const LINUX_RUN_SIZE_MB = '~114'
 const GITHUB_RELEASE_URL = `https://github.com/wolfbot-io/wolfbot-community/releases/tag/${RELEASE_TAG}`
 const LINUX_DEB_URL = `https://github.com/wolfbot-io/wolfbot-community/releases/download/${RELEASE_TAG}/WolfBot-Setup-linux-amd64.deb`
@@ -30,10 +30,10 @@ const LINUX_RUN_URL = `https://github.com/wolfbot-io/wolfbot-community/releases/
 // Windows is the Docker/WSL2 edition: one installer that runs the same signed Linux
 // components inside a private environment (docs/plans/WOLFBOT_WINDOWS_DOCKER_IMAGE_BASED_BUILD_PLAN.md).
 // It is attached to the same GitHub release as the Linux installer.
-const WINDOWS_RELEASE_TAG = 'v0.1.0-beta.20'
-const WINDOWS_VERSION_LABEL = '0.1.0-beta.20'
-const WINDOWS_RELEASE_DATE = '2026-11-14'
-const WINDOWS_EXE_SHA256 = 'dafe8822fb41fac4156b34dfde24f08709f7bb7145275e5243084201ee5ce092'
+const WINDOWS_RELEASE_TAG = 'v0.1.0-beta.27'
+const WINDOWS_VERSION_LABEL = '0.1.0-beta.27'
+const WINDOWS_RELEASE_DATE = '2027-01-02'
+const WINDOWS_EXE_SHA256 = '92e6e1551d1614b29f5941cf5afb9172924e2562527f15a026d3425d291bd629'
 const WINDOWS_EXE_SIZE_MB = '~87'
 const WINDOWS_EXE_URL = `https://github.com/wolfbot-io/wolfbot-community/releases/download/${WINDOWS_RELEASE_TAG}/WolfBot-Setup-${WINDOWS_VERSION_LABEL}-windows-amd64.exe`
 
@@ -67,7 +67,8 @@ export function DownloadCenter() {
             <p className="break-all">SHA256: {WINDOWS_EXE_SHA256}</p>
           </div>
           <div className="mt-3 rounded-lg border p-3 text-xs space-y-1" style={{ borderColor: 'rgba(245,158,11,0.3)', background: 'rgba(245,158,11,0.06)', color: '#FCD34D' }}>
-            <p className="font-semibold">Not code-signed</p>
+            <p className="font-semibold">Not code-signed, not yet tested on Windows</p>
+            <p style={{ color: '#94A3B8' }}>The last installer tested on Windows is <a href="https://github.com/wolfbot-io/wolfbot-community/releases/download/v0.1.0-beta.20/WolfBot-Setup-0.1.0-beta.20-windows-amd64.exe" className="underline">v0.1.0-beta.20</a>.</p>
             <p style={{ color: '#94A3B8' }}>This build is not yet code-signed, so Windows SmartScreen will show an unrecognized-publisher warning. Compare the SHA256 above with your download, then choose "More info" → "Run anyway" to continue.</p>
             <p style={{ color: '#94A3B8' }}>Setup installs everything itself (about 30–60 minutes the first time, mostly downloading). WolfBot only trades while your PC is on and awake — read the sleep note on the install page. An older Windows "Native" WolfBot must be uninstalled first. If your PC cannot run this edition (for example virtualization is off or blocked), setup installs the older Native edition for you automatically — do not download that file yourself.</p>
           </div>
@@ -137,8 +138,8 @@ export function DownloadCenter() {
           <div className="rounded-xl border p-5" style={{ background: '#0F172A', borderColor: 'rgba(255,255,255,0.07)' }}>
             <h3 className="text-sm font-semibold text-white mb-2">Windows (available now, public preview)</h3>
             <ul className="space-y-1 text-sm" style={{ color: '#94A3B8' }}>
-              <li>• Windows 11 (tested) or Windows 10 22H2+, 64-bit; virtualization enabled in BIOS</li>
-              <li>• At least 8 GB RAM and 50 GB free disk (this beta downloads all translation tiers)</li>
+              <li>• Windows 11 (tested with v0.1.0-beta.20) or Windows 10 22H2+, 64-bit; virtualization enabled in BIOS</li>
+              <li>• At least 8 GB RAM and 50 GB free disk</li>
               <li>• Docker, WSL and Ollama are set up for you inside a private environment</li>
               <li>• Not yet code-signed — Windows SmartScreen shows a warning, choose "Run anyway"</li>
               <li>• Join the <a href="https://github.com/wolfbot-io/wolfbot-community/discussions" target="_blank" rel="noopener noreferrer" className="hover:underline" style={{ color: '#00C9E8' }}>GitHub Discussions</a> for updates</li>
@@ -182,7 +183,7 @@ export function DownloadCenter() {
       </div>
 
       <div className="max-w-3xl mx-auto mt-12 flex flex-wrap items-center justify-center gap-4 text-sm">
-        <Link href="/releases/0.1.0-beta.26" className="hover:underline" style={{ color: '#00C9E8' }}>Release Notes</Link>
+        <Link href="/releases/0.1.0-beta.27" className="hover:underline" style={{ color: '#00C9E8' }}>Release Notes</Link>
         <span style={{ color: '#475569' }}>·</span>
         <a href={GITHUB_RELEASE_URL} target="_blank" rel="noopener noreferrer" className="hover:underline" style={{ color: '#00C9E8' }}>GitHub Release</a>
         <span style={{ color: '#475569' }}>·</span>

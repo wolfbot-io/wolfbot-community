@@ -48,17 +48,17 @@
 
 ---
 
-## Latest Release — v0.1.0-beta.26
+## Latest Release — v0.1.0-beta.27
 
-WolfBot Community **v0.1.0-beta.26** is the latest public release of the free self-hosted trading platform. It fixes MT5 connection with current MetaTrader builds, stops duplicate entries when the exchange does not answer, adds a backup stop-loss on Bybit and Bitget, and records trades closed by the account protections. The Windows installer is still v0.1.0-beta.20.
+WolfBot Community **v0.1.0-beta.27** is the latest public release of the free self-hosted trading platform. It adds Spot bots (preview, off by default) and more indicators to the Strategy Builder, supports the new OneBullEx API keys, calculates indicators faster, and brings the Windows installer to the same version. The Windows installer for this version has not been tested on Windows yet.
 
 Highlights:
 
-- **MT5 works with current MetaTrader builds** — new terminal image (Wine 11.10). Reconnect an MT5 account that was set up earlier if it shows no data.
-- **No duplicate entries on unknown position size** — WolfBot stops and warns instead of sending the order again.
-- **Backup stop-loss** on Bybit and Bitget Unified Account; Bitget TP/SL are limit orders by default.
-- **Complete history** — closes made by Account Profit Lock and Portfolio Loss Protection are recorded.
-- **Exchange-side closes recorded** (from v0.1.0-beta.25) — positions closed outside WolfBot appear in your history, even with Trailing off.
+- **Spot bots (preview, off by default)** in the Strategy Builder — limited real-order testing, see the release notes.
+- **More indicators** — MACD, Bollinger Bands, ADX, Stochastic and volume.
+- **OneBullEx** (experimental) works with the new ED25519 API keys.
+- **Faster indicator calculation**, same results.
+- **MT5 works with current MetaTrader builds** (from v0.1.0-beta.26).
 - **AI Analyst** (from v0.1.0-beta.21) — a read-only review of your own trade history: final result, win rate versus break-even, long/short mix, drawdown and a short AI commentary. Numbers are computed by code; it never places or changes an order. Runs on a local Ollama model or your own API key.
 - **Smarter Linux installer** — downloads only the Live Translate images your hardware can run, and installs a safe container-to-Ollama bridge (`WOLFBOT_ONECLICK_PULL_ALL_TIERS=1` / `WOLFBOT_OLLAMA_BRIDGE=0` restore the old behavior).
 - **Daily ROI gap fill** — days missed while the PC was off are recovered from the exchange (`WOLFBOT_ROI_GAP_FILL=0` disables).
@@ -77,13 +77,13 @@ Downloads:
 
 | Platform | File | Download | SHA256 |
 |---|---|---|---|
-| 🐧 Linux — Debian / Ubuntu | `WolfBot-Setup-linux-amd64.deb` | **[⬇️ Download .deb](https://github.com/wolfbot-io/wolfbot-community/releases/download/v0.1.0-beta.26/WolfBot-Setup-linux-amd64.deb)** | `72af4c1b90693c2e8dff6ca7db6324dec80da216faded85fce376a516aacf638` |
-| 🐧 Linux — any distro | `WolfBot-Setup-0.1.0-beta.26-linux-amd64.run` | **[⬇️ Download .run](https://github.com/wolfbot-io/wolfbot-community/releases/download/v0.1.0-beta.26/WolfBot-Setup-0.1.0-beta.26-linux-amd64.run)** | `97018a6e8035b50e7493b2d1f0007e942aea8fb51d7d6a12b5743196595c39e9` |
-| 🪟 Windows 64-bit (Docker edition) | `WolfBot-Setup-0.1.0-beta.20-windows-amd64.exe` | **[⬇️ Download .exe](https://github.com/wolfbot-io/wolfbot-community/releases/download/v0.1.0-beta.20/WolfBot-Setup-0.1.0-beta.20-windows-amd64.exe)** | `dafe8822fb41fac4156b34dfde24f08709f7bb7145275e5243084201ee5ce092` |
+| 🐧 Linux — Debian / Ubuntu | `WolfBot-Setup-linux-amd64.deb` | **[⬇️ Download .deb](https://github.com/wolfbot-io/wolfbot-community/releases/download/v0.1.0-beta.27/WolfBot-Setup-linux-amd64.deb)** | `2ebc3601fff29afa205a5197f0937fd600305ec55112d2a8471d66adfdb07b4d` |
+| 🐧 Linux — any distro | `WolfBot-Setup-0.1.0-beta.27-linux-amd64.run` | **[⬇️ Download .run](https://github.com/wolfbot-io/wolfbot-community/releases/download/v0.1.0-beta.27/WolfBot-Setup-0.1.0-beta.27-linux-amd64.run)** | `43301f34d43695dc0f3f594c8af19662e4625d8367239cdbb2e45ccee4223828` |
+| 🪟 Windows 64-bit (Docker edition) | `WolfBot-Setup-0.1.0-beta.27-windows-amd64.exe` | **[⬇️ Download .exe](https://github.com/wolfbot-io/wolfbot-community/releases/download/v0.1.0-beta.27/WolfBot-Setup-0.1.0-beta.27-windows-amd64.exe)** | `dafe8822fb41fac4156b34dfde24f08709f7bb7145275e5243084201ee5ce092` |
 
 Windows: public beta, not code-signed yet (SmartScreen will warn — compare the SHA256, then *More info → Run anyway*). Uninstall the older Windows "Native" build first.
 
-Read the full release notes: **[v0.1.0-beta.26](https://community.wolfbot.io/releases/0.1.0-beta.26)**.
+Read the full release notes: **[v0.1.0-beta.27](https://community.wolfbot.io/releases/0.1.0-beta.27)**.
 
 Recommended first run: install the signed package, open the local setup wizard, start with Simulation or a broker demo account, then add live trade-only API keys when you are ready.
 
@@ -199,7 +199,7 @@ This is an advanced, opt-in capability (`WOLFBOT_MCP_ENABLED`) aimed at users co
 
 ### Windows (public beta, not yet code-signed)
 ```powershell
-# 1. Download WolfBot-Setup-0.1.0-beta.20-windows-amd64.exe from community.wolfbot.io/download
+# 1. Download WolfBot-Setup-0.1.0-beta.27-windows-amd64.exe from community.wolfbot.io/download
 # 2. Double-click → "More info" → "Run anyway" (SmartScreen) → Install (first run ~30–60 min, mostly downloading) → Open WolfBot
 # 3. Connect a Demo account first — real market data, zero risk, no real funds
 # If your PC cannot run it (e.g. virtualization off/blocked) setup installs the older "Native" edition automatically.
