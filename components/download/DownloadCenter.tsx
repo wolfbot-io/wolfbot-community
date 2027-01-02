@@ -15,12 +15,12 @@ import { MobileDownloadNotice } from '@/components/download/MobileDownloadNotice
 // frontmatter pattern already used elsewhere on this site -- this repo has
 // no server-side rendering to look this up dynamically, see
 // next.config.mjs output: 'export').
-const RELEASE_TAG = 'v0.1.0-beta.25'
-const RELEASE_VERSION_LABEL = '0.1.0-beta.25'
-const RELEASE_DATE = '2027-01-01'
-const LINUX_DEB_SHA256 = 'd026c4c1656d8b804d8ec4ffe2a0cd06f8391642df4cb088f2d81059eac5a300'
+const RELEASE_TAG = 'v0.1.0-beta.26'
+const RELEASE_VERSION_LABEL = '0.1.0-beta.26'
+const RELEASE_DATE = '2027-01-02'
+const LINUX_DEB_SHA256 = '72af4c1b90693c2e8dff6ca7db6324dec80da216faded85fce376a516aacf638'
 const LINUX_DEB_SIZE_MB = '~87'
-const LINUX_RUN_SHA256 = '372366f9ec8511885799d2d2d6ccdfb4c40b3e37a98395c1adf5b7305fe4539f'
+const LINUX_RUN_SHA256 = '97018a6e8035b50e7493b2d1f0007e942aea8fb51d7d6a12b5743196595c39e9'
 const LINUX_RUN_SIZE_MB = '~114'
 const GITHUB_RELEASE_URL = `https://github.com/wolfbot-io/wolfbot-community/releases/tag/${RELEASE_TAG}`
 const LINUX_DEB_URL = `https://github.com/wolfbot-io/wolfbot-community/releases/download/${RELEASE_TAG}/WolfBot-Setup-linux-amd64.deb`
@@ -182,7 +182,7 @@ export function DownloadCenter() {
       </div>
 
       <div className="max-w-3xl mx-auto mt-12 flex flex-wrap items-center justify-center gap-4 text-sm">
-        <Link href="/releases/0.1.0-beta.25" className="hover:underline" style={{ color: '#00C9E8' }}>Release Notes</Link>
+        <Link href="/releases/0.1.0-beta.26" className="hover:underline" style={{ color: '#00C9E8' }}>Release Notes</Link>
         <span style={{ color: '#475569' }}>·</span>
         <a href={GITHUB_RELEASE_URL} target="_blank" rel="noopener noreferrer" className="hover:underline" style={{ color: '#00C9E8' }}>GitHub Release</a>
         <span style={{ color: '#475569' }}>·</span>

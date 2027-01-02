@@ -265,7 +265,7 @@ export const HOME_COPY: Record<string, HomeCopy> = {
     releaseTitle: 'Latest Release',
     releasePublicPreview: 'LATEST PUBLIC RELEASE',
     releaseBody:
-      'v0.1.0-beta.25 records trades closed on the exchange itself, starts reliably after a reboot, makes MT5 setup dependable, explains why Strategy Builder bots did or did not enter, and fixes KuCoin and BingX account connection. Signed Linux installers are available now; the Windows installer is still beta.20. Includes TradingView long/short/close webhooks, multi-broker crypto/futures support and the self-hosted MT5 bridge.',
+      'v0.1.0-beta.26 fixes MT5 connection with current MetaTrader builds, stops duplicate entries when the exchange does not answer, adds a backup stop-loss on Bybit and Bitget, and records trades closed by the account protections. Signed Linux installers are available now; the Windows installer is still beta.20. Includes TradingView long/short/close webhooks, multi-broker crypto/futures support and the self-hosted MT5 bridge.',
     releaseDownload: 'Download',
     releaseGitHub: 'GitHub Release',
     ghTitle: 'Join the Community',
@@ -442,7 +442,7 @@ export const HOME_COPY: Record<string, HomeCopy> = {
     releaseTitle: 'Bản phát hành mới nhất',
     releasePublicPreview: 'BẢN XEM TRƯỚC CÔNG KHAI',
     releaseBody:
-      'v0.1.0-beta.25 ghi nhận cả lệnh được đóng ngay trên sàn, khởi động ổn định sau khi bật lại máy, cài MT5 tin cậy hơn, giải thích vì sao bot Strategy Builder vào lệnh hay không, và sửa kết nối tài khoản KuCoin, BingX. Trình cài đặt Linux đã ký đã có sẵn; trình cài Windows vẫn là beta.20. Bao gồm webhook TradingView long/short/close, hỗ trợ đa sàn crypto/futures và cầu nối MT5 tự host.',
+      'v0.1.0-beta.26 sửa lỗi MT5 không kết nối được với bản MetaTrader hiện tại, không gửi lặp lệnh vào khi sàn không trả lời, thêm cắt lỗ dự phòng trên Bybit và Bitget, và ghi nhận lệnh đóng bởi các lớp bảo vệ tài khoản. Trình cài đặt Linux đã ký đã có sẵn; trình cài Windows vẫn là beta.20. Bao gồm webhook TradingView long/short/close, hỗ trợ đa sàn crypto/futures và cầu nối MT5 tự host.',
     releaseDownload: 'Tải xuống',
     releaseGitHub: 'Bản phát hành GitHub',
     ghTitle: 'Tham gia Cộng đồng',

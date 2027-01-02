@@ -10,7 +10,7 @@ import { localizeHref } from '@/lib/localized-links'
 // NOT `prerelease: true` (so the in-app updater's `/releases/latest` alias
 // dependency works) -- update RELEASE_TAG here on each new release since
 // this static export has no server-side lookup to do it dynamically.
-const RELEASE_TAG = 'v0.1.0-beta.25'
+const RELEASE_TAG = 'v0.1.0-beta.26'
 const GITHUB_RELEASE_URL = `https://github.com/wolfbot-io/wolfbot-community/releases/tag/${RELEASE_TAG}`
 
 // Dark theme per prototypes/figma-make design language.
@@ -24,7 +24,7 @@ export function LatestRelease({ copy, locale }: LocaleProps) {
           <span className="text-xs font-semibold px-2 py-0.5 rounded" style={{ background: 'rgba(0,201,232,0.15)', color: '#67E8F9' }}>{c.releasePublicPreview || 'LATEST PUBLIC RELEASE'}</span>
           <span className="text-white font-bold">{RELEASE_TAG}</span>
         </div>
-        <p className="text-sm mb-6" style={{ color: '#94A3B8' }}>{c.releaseBody || 'v0.1.0-beta.25 records trades closed on the exchange itself, starts reliably after a reboot, makes MT5 setup dependable, explains why Strategy Builder bots did or did not enter, and fixes KuCoin and BingX account connection. Signed Linux installers are available now; the Windows installer is still beta.20. Includes TradingView long/short/close webhooks, multi-broker crypto/futures support and the self-hosted MT5 bridge.'}</p>
+        <p className="text-sm mb-6" style={{ color: '#94A3B8' }}>{c.releaseBody || 'v0.1.0-beta.26 fixes MT5 connection with current MetaTrader builds, stops duplicate entries when the exchange does not answer, adds a backup stop-loss on Bybit and Bitget, and records trades closed by the account protections. Signed Linux installers are available now; the Windows installer is still beta.20. Includes TradingView long/short/close webhooks, multi-broker crypto/futures support and the self-hosted MT5 bridge.'}</p>
         <div className="flex flex-wrap gap-4">
           <Link
             href={localizeHref('/download', locale ?? null)}
